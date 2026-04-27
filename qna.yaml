@@ -1,0 +1,65 @@
+version: 3
+created_by: cedricclyburn
+domain: trivia
+document_outline: 'A summary of record-breaking slot machine jackpots in Las Vegas history, focusing on the 2003 Megabucks win at the Excalibur.'
+seed_examples:
+  - context: |
+      The biggest Las Vegas slot jackpot of $39,713,982.25 was won on March 21, 2003 on a
+      Megabucks machine at the Excalibur Hotel-Casino in Las Vegas, Nevada, USA.
+    questions_and_answers:
+      - question: When and where was the biggest Las Vegas slot machine jackpot won?
+        answer: The biggest jackpot was won on March 21, 2003, at the Excalibur Hotel-Casino.
+      - question: Which specific slot machine produced the record-breaking 2003 jackpot?
+        answer: The record jackpot was won on a Megabucks machine.
+      - question: In which city and state did the $39.7 million jackpot occur?
+        answer: It occurred in Las Vegas, Nevada.
+
+  - context: |
+      The winner of the $39,713,982.25 Megabucks jackpot in 2003 was a 25-year-old software
+      engineer from Los Angeles. He had put $100 into the machine before winning.
+    questions_and_answers:
+      - question: How much money did the winner put in the slot machine before hitting the record jackpot?
+        answer: The winner put $100 into the Megabucks machine.
+      - question: What was the occupation of the person who won the largest Vegas slot jackpot?
+        answer: The winner was a software engineer.
+      - question: How old was the winner of the 2003 record-breaking jackpot?
+        answer: The winner was 25 years old at the time.
+
+  - context: |
+      The record-breaking Las Vegas jackpot was equivalent to £25,361,761 in British pounds at
+      the time of the win in March 2003. This remains the largest slot payout in history.
+    questions_and_answers:
+      - question: What was the record-breaking Las Vegas jackpot worth in British pounds?
+        answer: It was worth approximately £25,361,761.
+      - question: Does the 2003 Excalibur win still hold a world record?
+        answer: Yes, it remains the largest slot machine payout in history.
+      - question: What month and year is associated with the £25.3 million equivalent payout?
+        answer: The payout occurred in March 2003.
+
+  - context: |
+      Megabucks is a progressive slot machine network in Nevada. The 2003 win at the Excalibur
+      surpassed all previous records, including a $34.9 million win at the Desert Inn in 2000.
+    questions_and_answers:
+      - question: What type of slot machine network is Megabucks?
+        answer: It is a progressive slot machine network in Nevada.
+      - question: Which hotel held a previous record with a $34.9 million win in 2000?
+        answer: The Desert Inn held the previous record.
+      - question: Did the 2003 Excalibur win exceed the record set in the year 2000?
+        answer: Yes, it surpassed the $34.9 million record set in 2000.
+
+  - context: |
+      The Excalibur Hotel-Casino, where the record jackpot was won, is themed after the legend
+      of King Arthur. It is located on the Las Vegas Strip and opened in 1990.
+    questions_and_answers:
+      - question: What is the theme of the Excalibur Hotel-Casino?
+        answer: The hotel is themed after the legend of King Arthur.
+      - question: On which famous road is the Excalibur Hotel-Casino located?
+        answer: It is located on the Las Vegas Strip.
+      - question: In what year did the Excalibur Hotel-Casino first open?
+        answer: The hotel opened in 1990.
+
+document:
+  repo: https://github.com/cedricclyburn/las-vegas-gambling-knowledge.git
+  commit: 2f3b881
+  patterns:
+    - biggest_vegas_jackpots.md
